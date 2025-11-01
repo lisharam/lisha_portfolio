@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lisha Ram — Portfolio</title>
+  <link rel="icon" href="assets/logo.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Lisha Ram home">
+      <!-- inline SVG fallback -->
+      <img src="assets/logo.svg" alt="LR logo" />
+    </a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌓</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <h1>Hello, I’m <span class="name">Lisha Ram</span> ✨</h1>
+        <p class="tagline">Web Developer • Event Designer • Information Science Engineer</p>
+        <p class="cta"><a href="#projects" class="btn">View My Work</a></p>
+        <div class="hero-wave" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="about" class="card section">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a passionate and curious 3rd-year B.Tech student in Information Science and Engineering (ISE) at Jain (Deemed-to-be University). I'm deeply interested in Python development, web technologies, and creative problem-solving. I love exploring how technology can be used to design innovative solutions that make everyday life easier and more efficient.</p>
+          <p>Beyond coding, I enjoy designing, organizing events, and working on creative ideas that bring people together. I believe in continuous learning, teamwork, and combining both technical and creative skills to achieve meaningful results. I'm always excited to take on new challenges, learn new tools, and grow as both a developer and a creator.</p>
+          <a href="#contact" class="btn">Get in Touch</a>
+        </div>
+        <div class="about-stats">
+          <div class="stat"><strong>Current Internships</strong><span>Main Flow Services (Python Developer) • Hawky (Business Development)</span></div>
+          <div class="stat"><strong>Course</strong><span>B.Tech (ISE)</span></div>
+          <div class="stat"><strong>Location</strong><span>India</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="card section">
+      <h2>Skills & Expertise</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <h3>Programming Languages</h3>
+          <div class="bar"><div class="fill" style="--w:90%;">Python · JavaScript · HTML5 · CSS3</div></div>
+        </div>
+        <div class="skill">
+          <h3>Web Development</h3>
+          <div class="bar"><div class="fill" style="--w:85%;">Front-end Design · Responsive Layouts · UI Enhancement</div></div>
+        </div>
+        <div class="skill">
+          <h3>Frameworks & Tools</h3>
+          <div class="bar"><div class="fill" style="--w:80%;">Flask · Bootstrap · Git · GitHub</div></div>
+        </div>
+        <div class="skill">
+          <h3>Database & Cloud</h3>
+          <div class="bar"><div class="fill" style="--w:75%;">MySQL · MongoDB · RESTful APIs</div></div>
+        </div>
+        <div class="skill">
+          <h3>UI/UX Design</h3>
+          <div class="bar"><div class="fill" style="--w:85%;">User-Centered Design · Visual Interfaces</div></div>
+        </div>
+        <div class="skill">
+          <h3>Professional Skills</h3>
+          <div class="bar"><div class="fill" style="--w:90%;">Event Management · Team Leadership · Client Communication</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="card section">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project">
+          <h3>Crop Health Analyzer</h3>
+          <p>A web-based tool that uses machine learning and image analysis to help farmers monitor crop health and improve agricultural productivity. Features image processing for early detection of crop stress and diseases.</p>
+          <p class="tags">Python · Flask · OpenCV · Machine Learning</p>
+          <p class="project-link"><a href="https://github.com/lisharam/crop_health_analyzer" target="_blank" class="btn">View on GitHub</a></p>
+        </article>
+        <article class="project">
+          <h3>AI Fire Detection Simulation</h3>
+          <p>Simulation demonstrating an IoT + ML pipeline for early fire detection and alerting in constrained environments.</p>
+          <p class="tags">Raspberry Pi · Sensors · Prototype</p>
+        </article>
+        <article class="project">
+          <h3>Story Stitch</h3>
+          <p>An interactive storytelling platform where users can create, edit, and share short stories through a clean, user-friendly interface. Built with a focus on engaging user experience and responsive design.</p>
+          <p class="tags">HTML · CSS · JavaScript · Flask · Web Design</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="card section">
+      <h2>Achievements & Experience</h2>
+      <ol class="timeline">
+        <li>
+          <span class="year">2025</span>
+          <strong>Python Developer Intern — Main Flow Services and Technologies Pvt. Ltd.</strong>
+          <p>Writing efficient, scalable code and contributing to web-based applications. Developing and debugging Python modules, collaborating with the team on real-world projects, and enhancing knowledge of backend logic, APIs, and data handling.</p>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <strong>Business Development Intern — Hawky</strong>
+          <p>Contributing to business development and growth strategies through market research, building client relationships, and supporting innovative ideas that connect technology with business opportunities. Strengthening communication, analytical, and entrepreneurial skills.</p>
+        </li>
+        <li><span class="year">2024</span> Lead, College Event — Managed design & execution for campus events</li>
+        <li><span class="year">2023</span> Projects — Crop Health Analyzer, various academic projects</li>
+      </ol>
+    </section>
+
+    <section id="contact" class="card section">
+      <h2>Contact / Let’s Connect</h2>
+      <form id="contactForm" class="contact-form" onsubmit="handleContact(event)">
+        <input name="name" placeholder="Your name" required />
+        <input name="email" type="email" placeholder="Email" required />
+        <textarea name="message" placeholder="Message" rows="4" required></textarea>
+        <button class="btn" type="submit">Send Message</button>
+        <p class="socials">Connect: <a href="https://www.linkedin.com/in/lisha-ram-2176192a8" target="_blank" aria-label="LinkedIn">LinkedIn</a> · <a href="https://github.com/lisharam" target="_blank" aria-label="GitHub">GitHub</a> · <a href="mailto:lisharam25@gmail.com" aria-label="email">Email</a></p>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Lisha Ram — Designed with elegance.</p>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
