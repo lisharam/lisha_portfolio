@@ -43,7 +43,6 @@
           <a href="#contact" class="btn">Get in Touch</a>
         </div>
         <div class="about-stats">
-          <div class="stat"><strong>Current Internships</strong><span>Main Flow Services (Python Developer) • Hawky (Business Development)</span></div>
           <div class="stat"><strong>Course</strong><span>B.Tech (ISE)</span></div>
           <div class="stat"><strong>Location</strong><span>India</span></div>
         </div>
@@ -120,8 +119,57 @@
       </ol>
     </section>
 
+    <section id="certifications" class="card section">
+      <h2>Certifications & Achievements</h2>
+      <div class="certifications-grid">
+        <div class="cert-card">
+          <h3>Responsive Web Design Certificate</h3>
+          <p>FreeCodeCamp</p>
+          <a href="assets/certificates/fcc Certificate lisha.pdf" target="_blank" class="cert-link">View Certificate</a>
+        </div>
+        <div class="cert-card">
+          <h3>Git & GitHub Fundamentals</h3>
+          <p>Version Control & Collaboration</p>
+          <a href="assets/certificates/git certificate.pdf" target="_blank" class="cert-link">View Certificate</a>
+        </div>
+        <div class="cert-card">
+          <h3>Information Management Systems</h3>
+          <p>Database & System Design</p>
+          <a href="assets/certificates/ims system ,database.pdf" target="_blank" class="cert-link">View Certificate</a>
+        </div>
+        <div class="cert-card">
+          <h3>Database Management Systems</h3>
+          <p>Coursera</p>
+          <a href="assets/certificates/Coursera DBMS Certificate lisha.pdf" target="_blank" class="cert-link">View Certificate</a>
+        </div>
+        <div class="cert-card">
+          <h3>Data Communication Networks</h3>
+          <p>Coursera</p>
+          <a href="assets/certificates/Coursera dcn certificate.pdf" target="_blank" class="cert-link">View Certificate</a>
+        </div>
+        <div class="cert-card">
+          <h3>Operating Systems</h3>
+          <p>OS Concepts & Architecture</p>
+          <a href="assets/certificates/Coursera OperatingSystem LISHA.pdf" target="_blank" class="cert-link">View Certificate</a>
+        </div>
+        <div class="cert-card">
+          <h3>Enterprise Resource Planning</h3>
+          <p>Coursera</p>
+          <a href="assets/certificates/Coursera ERP.pdf" target="_blank" class="cert-link">View Certificate</a>
+        </div>
+        <div class="cert-card">
+          <h3>Software Testing & QA</h3>
+          <p>Testing Methodologies</p>
+          <a href="assets/certificates/Coursera software testing.pdf" target="_blank" class="cert-link">View Certificate</a>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 24px;">
+        <a href="assets/resume/resume.pdf" download class="btn" style="display: inline-block; background: var(--accent); color: white; padding: 12px 24px;">⬇ Download Full Resume</a>
+      </div>
+    </section>
+
     <section id="contact" class="card section">
-      <h2>Contact / Let’s Connect</h2>
+      <h2>Contact / Let's Connect</h2>
       <form id="contactForm" class="contact-form" onsubmit="handleContact(event)">
         <input name="name" placeholder="Your name" required />
         <input name="email" type="email" placeholder="Email" required />
@@ -136,6 +184,11 @@
     </footer>
   </main>
 
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/index.min.js"></script>
+  <script>
+    emailjs.init('EsPzpXtTjj4Rt_z75');
+  </script>
   <script src="js/main.js"></script>
 </body>
 </html>
